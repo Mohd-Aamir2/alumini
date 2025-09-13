@@ -1,3 +1,59 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "user-avatar-1",
+      "description": "User avatar for Jane Doe",
+      "imageUrl": "https://picsum.photos/seed/avatar1/100/100",
+      "imageHint": "woman portrait"
+    },
+    {
+      "id": "event-tech-summit",
+      "description": "Thumbnail for Tech Innovators Summit",
+      "imageUrl": "https://picsum.photos/seed/event1/600/400",
+      "imageHint": "conference technology"
+    },
+    {
+      "id": "event-marketing-masterclass",
+      "description": "Thumbnail for Marketing Masterclass",
+      "imageUrl": "https://picsum.photos/seed/event2/600/400",
+      "imageHint": "marketing workshop"
+    },
+    {
+      "id": "event-finance-forum",
+      "description": "Thumbnail for Finance & Investment Forum",
+      "imageUrl": "https://picsum.photos/seed/event3/600/400",
+      "imageHint": "finance meeting"
+    },
+    {
+      "id": "event-alumni-gala",
+      "description": "Thumbnail for Annual Alumni Gala",
+      "imageUrl": "https://picsum.photos/seed/event4/600/400",
+      "imageHint": "formal event"
+    },
+    {
+      "id": "event-startup-pitch",
+      "description": "Thumbnail for Startup Pitch Night",
+      "imageUrl": "https://picsum.photos/seed/event5/600/400",
+      "imageHint": "startup presentation"
+    },
+    {
+      "id": "alumni-profile-1",
+      "description": "Profile picture for Alex Johnson",
+      "imageUrl": "https://picsum.photos/seed/alumni1/100/100",
+      "imageHint": "man portrait"
+    },
+    {
+      "id": "alumni-profile-2",
+      "description": "Profile picture for Maria Garcia",
+      "imageUrl": "https://picsum.photos/seed/alumni2/100/100",
+      "imageHint": "woman smiling"
+    },
+    {
+      "id": "alumni-profile-3",
+      "description": "Profile picture for David Chen",
+      "imageUrl": "https://picsum.photos/seed/alumni3/100/100",
+      "imageHint": "professional man"
+    }
+  ]
 }
